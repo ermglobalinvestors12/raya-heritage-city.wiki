@@ -24,6 +24,7 @@ Purchasing a plot under the [YEIDA scheme](https://www.ermglobalinvestors.com/) 
 The corporate plots offered under the [YEIDA Plots Scheme](https://www.ermglobalinvestors.com/) present a compelling opportunity for businesses to establish themselves in a burgeoning economic zone. With strategic location advantages, robust infrastructure, and strong government support, investing in Yamuna Authority Plots is a prudent decision for forward-thinking enterprises.
 
 **Address :-** B-101, 1st Floor, Urbtech Trade Centre, Sector -132, GB Nagar, Noida Expressway, UP-201304
+
 **Number :-** 9711199915
 
 **Website :-** https://www.ermglobalinvestors.com/ 
