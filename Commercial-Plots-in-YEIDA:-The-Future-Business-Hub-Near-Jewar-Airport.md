@@ -70,6 +70,6 @@ Uttar Pradesh business expansion is basically dependent on the YEIDA. Apart from
 
 **Email:-** contact@ermglobalinvestors.com
 
-**Phone no: **+91 9711199915
+**Phone no:** +91 9711199915
 
 **Website:-** https://www.ermglobalinvestors.com/
