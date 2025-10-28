@@ -1,3 +1,5 @@
+
+![Latest YEIDA Plot Schemes Opportunities Near Jewar Airport](https://github.com/user-attachments/assets/856357eb-f938-4f47-9798-458ed7b05fc4)
 ## Introduction
 The Yamuna Expressway Industrial Development Authority (YEIDA) has once again opened doors for homebuyers, business owners, and investors through its latest plot schemes. These schemes cover **[residential](https://www.ermglobalinvestors.com/)**, commercial, industrial, and institutional plots — all strategically located near Jewar Airport, the upcoming international hub of Uttar Pradesh.
 ## YEIDA: The Power Behind Planned Growth
