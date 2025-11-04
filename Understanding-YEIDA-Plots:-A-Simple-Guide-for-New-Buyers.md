@@ -1,3 +1,5 @@
+
+![Emergency Preparedness (3)](https://github.com/user-attachments/assets/497af507-5d10-45f0-b6b3-4e7245b8c8d3)
 ## Introduction
 The real estate scene around the Yamuna Expressway has been changing fast. Not just change for the sake of change, but real growth—the kind that builds cities, industries, communities, and futures. And right at the center of this transformation stands YEIDA, also known as the Yamuna Expressway Industrial Development Authority.
 People talk a lot about **[YEIDA Plots](https://www.ermglobalinvestors.com/)**, but many still don’t fully understand what makes this region so important. Let’s break it down simply, without the usual buzzwords and salesman talk.
@@ -42,4 +44,4 @@ Ans: Yes, once possession and approvals are in place.
 
 **Q4. Are there options for business spaces in YEIDA?**
 
-Ans: Yes. Commercial shops, commercial plots, corporate plots, and industrial plots are all available depending on project and location.
+Ans: Yes. Commercial shops, commercial plots, corporate plots, and industrial plots are all available depending on the project and location.
