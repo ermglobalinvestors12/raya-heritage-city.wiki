@@ -1,3 +1,5 @@
+
+![Institutional Plots in YEIDA](https://github.com/user-attachments/assets/0a227e51-93f6-4beb-9289-970852c27849)
 ## Introduction 
 The Yamuna Expressway Industrial Development Authority (YEIDA) is emerging as a strong centre for education, training, healthcare, and public services. With the upcoming Jewar International Airport and rapid development across the Yamuna Expressway, the need for well-planned institutional land has grown fast. This demand has pushed many investors, organisations, and institutions to explore **[institutional plots in YEIDA](https://www.ermglobalinvestors.com/institutional-plots/)**, where growth meets opportunity.
 ## The Importance of Institutional Plots Near the Yamuna Expressway
