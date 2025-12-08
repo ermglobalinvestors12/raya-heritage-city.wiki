@@ -37,14 +37,19 @@ If you want to invest in land with connectivity, infrastructure, industrial prom
 ### FAQ
 **Q1. What is UPEIDA, and what does it do?**
 Ans: UPEIDA stands for Uttar Pradesh Expressways Industrial Development Authority — it builds and maintains expressways, develops industrial corridors, allocates plots for industry/logistics, and works to improve connectivity across UP.
+
 **Q2. What kind of plots are available under UPEIDA?**
 Ans: Industrial plots, logistics-friendly land, defence-corridor plots, manufacturing hub land, and general expressway-linked real-estate plots in multiple districts and nodes.
+
 **Q3. Why should I invest in UPEIDA-linked land now?**
 Ans: Because infrastructure projects (expressways, defence corridors, industrial clusters) are actively underway, which improves connectivity and demand, making land a good long-term investment.
+
 **Q4. Is it safe to invest via a broker like ERM Global Investors?**
 Ans: Yes — a reputed firm listing UPEIDA plots helps avoid shady deals. ERM provides clarity on which plots are official, connected to expressways, and under correct allotment schemes.
+
 **Q5. What types of businesses or uses suit UPEIDA plots?**
 Ans: Manufacturing units, warehouses, logistic centres, defence-supply firms, industrial units, storage hubs — even future commercial or mixed-use developments, depending on zone and permissions.
+
 
 Address:- B-101, 1st Floor, Urbtech Trade Centre, Sector -132, GB Nagar, Noida Expressway, UP-201304.
 Email:- contact@ermglobalinvestors.com
